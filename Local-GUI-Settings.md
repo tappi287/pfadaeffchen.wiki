@@ -10,6 +10,6 @@ This will list the available Maya versions that are compatible(2016.5 and 2017 U
 
 To avoid traffic on network hardware, for security reasons and to determine the correct network device to communicate with remote clients: Please enter your IP subnet(s) in which the server and clients should operate. Eg. 192.178.1; 192.110.10;
 
-- Process Job Queue
+- [x] Process Job Queue
 
 En-/disable further processing of the Job queue. Unchecking this will stop working down the queue but finish currently running jobs.
