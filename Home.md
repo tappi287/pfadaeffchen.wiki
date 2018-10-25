@@ -5,6 +5,11 @@ For basic installation instructions and requirements see the [ReadMe](https://gi
 ***
 
 ### Remote client options
+
+<p align="center">
+<img src="https://github.com/tappi287/pfadaeffchen/blob/master/res/Screenshot_knecht.PNG" />
+</p>
+
 - **Job name**:
 
     A name for your reference. Must not contain spaces or special characters.
@@ -16,10 +21,6 @@ For basic installation instructions and requirements see the [ReadMe](https://gi
 - **Output path**:
 
     Network path were results will be saved. Sub directory _render_output/scene_timestring_ will be created in this path.
-
-<p align="center">
-<img src="https://github.com/tappi287/pfadaeffchen/blob/master/res/Screenshot_knecht.PNG" />
-</p>
 
 - [x] **Maya Delete Hidden Objects**
 
