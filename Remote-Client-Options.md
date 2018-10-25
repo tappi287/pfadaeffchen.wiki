@@ -38,3 +38,28 @@
          - good anti-aliasing +
          - keeps the entire scene in memory +
          - reliability and results vary depending on hardware and drivers --
+
+# Context Menu
+<p align="center">
+<img src="https://github.com/tappi287/pfadaeffchen/blob/master/res/Screenshot_knecht_context.PNG" />
+</p>
+
+
+- [x] **Cancel Job**
+
+    Cancel the currently selected job. If the Job status is at _Layer Creation_ or _Rendering_ these Maya processes will be killed.
+
+
+- [x] **Force PSD Creation**
+
+    Force the current Job in status _Image Detection_ to immediately create a PSD File from already rendered frames and finish the job. Running Maya processes will not be killed and finish their tasks.
+
+
+- [x] **Open Output directory**
+
+    Open an explorer window pointing to the output directory of the currently selected Job.
+
+
+- [x] **Move to top/at the end of the queue**
+
+    Move the currently selected Job to the top or the end of the queue. You can not move a Job above an already running Job.
