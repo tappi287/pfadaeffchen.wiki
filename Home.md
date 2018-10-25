@@ -1,48 +1,5 @@
 ## Welcome to the Pfad Aeffchen wiki!
 For basic installation instructions and requirements see the [ReadMe](https://github.com/tappi287/pfadaeffchen).
- 
 
-***
-
-### Remote client options
-
-<p align="center">
-<img src="https://github.com/tappi287/pfadaeffchen/blob/master/res/Screenshot_knecht.PNG" />
-</p>
-
-- **Job name**:
-
-    A name for your reference. Must not contain spaces or special characters.
-
-- **Scene path**:
-
-    Network path to the scene file. This path must be available to the server!
-
-- **Output path**:
-
-    Network path were results will be saved. Sub directory _render_output/scene_timestring_ will be created in this path.
-
-- [x] **Maya Delete Hidden Objects**
-
-    This will delete all invisible objects in the scene. Drastically speeds up render time and layer creation process. If you encounter a lot of _blinn_xx_ objects(which are objects without a shading group) consider turning this off. Otherwise leave this on.
-
-- [x] **CSB Ignore Hidden Objects**
-
-    This will tell the CSB importer to ignore hidden objects(not switches) on import. If you encounter missing content, because of nested instancing, consider to turn this off. Otherwise leave this on.
-
-    ### Warning:
-    If you disable one of the above options to avoid lost shading groups due to deeply nested instancing. Make sure to manually delete unnecessary objects from your scene prior to submitting it. Otherwise you will end up with _**thousands of layers and days of render time!**_
-
-    ### Renderer
-    - [ ] **mayaSoftware**
-
-         - very robust and reliable ++
-         - very good anti-aliasing ++
-         - re-loads the entire scene for every frame --
-         - very, very slow --
-
-    - [ ] **mayaHardware2**
-         - very, very fast +++
-         - good anti-aliasing +
-         - keeps the entire scene in memory +
-         - reliability and results vary depending on hardware and drivers --
+#### Wiki Contents
+* [Remote Client Options](https://github.com/tappi287/pfadaeffchen/wiki/Remote-Client-Options)
