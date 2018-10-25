@@ -4,7 +4,7 @@
 
 - **Job name**:
 
-    A name for your reference. Must not contain spaces or special characters.
+    A name for your reference. Must not contain spaces or special characters. Will automatically be filled with a generic name if left empty.
 
 - **Scene path**:
 
