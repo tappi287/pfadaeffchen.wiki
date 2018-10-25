@@ -52,7 +52,7 @@
 
 - [x] **Force PSD Creation**
 
-    Force the current Job in status _Image Detection_ to immediately create a PSD File from already rendered frames and finish the job. Running Maya processes will not be killed and finish their tasks.
+    Force the Job currently in status _Image Detection_ to immediately create a PSD File from already rendered frames and finish the job. Running Maya processes will not be killed and finish their tasks.
 
 
 - [x] **Open Output directory**
