@@ -60,6 +60,10 @@
     Open an explorer window pointing to the output directory of the currently selected Job.
 
 
+- [x] **Delete Maya Rendering Scene**
+
+    Delete the rendering scene _scene-name_render.mb_ that is created next to your scene file.
+
 - [x] **Move to top/at the end of the queue**
 
     Move the currently selected Job to the top or the end of the queue. You can not move a Job above an already running Job.
