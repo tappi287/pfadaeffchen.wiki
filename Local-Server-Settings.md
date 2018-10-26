@@ -1,3 +1,5 @@
+![Pfad_Aeffchen_Screenshot](https://github.com/tappi287/pfadaeffchen/blob/master/res/Screenshot.PNG)
+
 ### Local Job Tab
 Please refere to the [Remote Client Options](https://github.com/tappi287/pfadaeffchen/wiki/Remote-Client-Options) Wiki page. The options work the exact same way in the server Job Tab.
 
@@ -19,3 +21,7 @@ En-/disable further processing of the Job queue. Unchecking this will stop worki
 - Enable Render Service
 
 En-/disable broadcasting the server adress to the network. When disabled: clients will not be able to connect. Already connected clients can still submit Jobs and receive status updates.
+
+### Image Detection Window
+
+- Force PSD Creation
