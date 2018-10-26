@@ -13,3 +13,9 @@ To avoid traffic on network hardware, for security reasons and to determine the 
 - [x] Process Job Queue
 
 En-/disable further processing of the Job queue. Unchecking this will stop working down the queue but finish currently running jobs.
+
+### Buttons
+
+- Enable render service
+
+En-/disable broadcasting the server adress to the network. When disabled: clients will not be able to connect. Already connected clients can still submit Jobs and receive status updates.
