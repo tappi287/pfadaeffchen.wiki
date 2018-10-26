@@ -14,7 +14,7 @@
 
     Network path were results will be saved. Sub directory _render_output/scene_timestring_ will be created in this path.
 
-###
+### --
 
 - [x] **Maya Delete Hidden Objects**
 
@@ -26,6 +26,8 @@
 
     ### Warning:
     If you disable one of the above options to avoid lost shading groups due to deeply nested instancing. Make sure to manually delete unnecessary objects from your scene prior to submitting it. Otherwise you will end up with _**thousands of layers and days of render time!**_
+
+### --
 
     ### Renderer
     - [ ] **mayaSoftware**
@@ -40,6 +42,8 @@
          - good anti-aliasing +
          - keeps the entire scene in memory +
          - reliability and results vary depending on hardware and drivers --
+
+### --
 
 # Context Menu
 <p align="center">
