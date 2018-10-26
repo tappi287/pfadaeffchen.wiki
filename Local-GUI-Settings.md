@@ -16,6 +16,6 @@ En-/disable further processing of the Job queue. Unchecking this will stop worki
 
 ### Buttons
 
-- Enable render service
+- Enable Render Service
 
 En-/disable broadcasting the server adress to the network. When disabled: clients will not be able to connect. Already connected clients can still submit Jobs and receive status updates.
