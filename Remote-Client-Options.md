@@ -14,6 +14,8 @@
 
     Network path were results will be saved. Sub directory _render_output/scene_timestring_ will be created in this path.
 
+###
+
 - [x] **Maya Delete Hidden Objects**
 
     This will delete all invisible objects in the scene. Drastically speeds up render time and layer creation process. If you encounter a lot of _blinn_xx_ objects(which are objects without a shading group) consider turning this off. Otherwise leave this on.
