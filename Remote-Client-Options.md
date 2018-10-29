@@ -8,11 +8,13 @@
 
 - **Scene path**:
 
-    Network path to the scene file. This path must be available to the server!
+    Network path to the scene file.
 
 - **Output path**:
 
     Network path were results will be saved. Sub directory _render_output/scene_timestring_ will be created in this path.
+
+    **Output and Scene paths must be available to the server!**
 
 ***
 
@@ -24,8 +26,8 @@
 
     This will tell the CSB importer to ignore hidden objects(not switches) on import. If you encounter missing content, because of nested instancing, consider to turn this off. Otherwise leave this on.
 
-    ### Warning:
-    If you disable one of the above options to avoid lost shading groups due to deeply nested instancing. Make sure to manually delete unnecessary objects from your scene prior to submitting it. Otherwise you will end up with _**thousands of layers and days of render time!**_
+    ### ---- Warning ----
+    If you disable "delete hidden objects" or "ignore hidden objects" to avoid lost shading groups due to deeply nested instancing. Make sure to manually delete unnecessary objects from your scene prior to submitting it. Otherwise you will end up with _**thousands of layers and days of render time!**_
 
 ***
 
