@@ -3,37 +3,33 @@
 </p>
 
 - **Job name**:
-
     A name for your reference. Must not contain spaces or special characters. Will automatically be filled with a generic name if left empty.
 
 - **Scene path**:
-
     Network path to the scene file.
 
 - **Output path**:
-
     Network path were results will be saved. Sub directory _render_output/scene_timestring_ will be created in this path.
 
-    **Output and Scene paths must be available to the server!**
+    **<div align="center">Output and Scene paths must be available to the server!</div>**
 
 ***
 
 - [x] **Maya Delete Hidden Objects**
 
     This will delete all invisible objects in the scene. Drastically speeds up render time and layer creation process. If you encounter a lot of _blinn_xx_ objects(which are objects without a shading group) consider turning this off. Otherwise leave this on.
-This option has no effect when using arnold.
 
 - [x] **CSB Ignore Hidden Objects**
 
     This will tell the CSB importer to ignore hidden objects(not switches) on import. If you encounter missing content, because of nested instancing, consider to turn this off. Otherwise leave this on.
 
     ### ---- Warning ----
-    If you disable "delete hidden objects" or "ignore hidden objects" to avoid lost shading groups due to deeply nested instancing. Make sure to manually delete unnecessary objects from your scene prior to submitting it. Otherwise you will end up with _**thousands of layers and days of render time!**_. This warning does not apply to the arnold render options.
+    If you disable "delete hidden objects" or "ignore hidden objects" to avoid lost shading groups due to deeply nested instancing, make sure to manually delete unnecessary objects from your scene prior to submitting it. Otherwise you will end up with _thousands of layers and days of render time!_. **This warning does not apply to the arnold render options because it does not create render layers but uses a single cryptomatte AOV instead.**
 
 ***
 
 ### Renderer
-- [ ] **arnold**
+- [x] **arnold**
     - very robust and reliable ++
     - very good anti-aliasing ++
     - will use cryptomatte instead of render layers(greatly reduces render time) ++
@@ -67,7 +63,7 @@ This option has no effect when using arnold.
 
 - [x] **Force PSD Creation**
 
-    Force the Job currently in status _Image Detection_ to immediately create a PSD File from already rendered frames and finish the job. Running Maya processes will not be killed and finish their tasks.
+    Force the Job currently in status _Image Detection_ to immediately create a PSD File from already rendered frames and finish the job. Running Maya processes will not be killed and finish their tasks. Canceling a arnold rendering will not create any PSD at all.
 
 
 - [x] **Open Output directory**
