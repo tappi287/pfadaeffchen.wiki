@@ -23,6 +23,11 @@
 
     This will tell the CSB importer to ignore hidden objects(not switches) on import. If you encounter missing content, because of nested instancing, consider to turn this off. Otherwise leave this on.
 
+
+- [ ] **Use scene settings**
+
+    This will use the scene setting of the maya binary scene if enabled. Use this for eg. arnold if you setup the cryptomatte AOV yourself. Otherwise leave this off!
+
     ### ---- Warning ----
     If you disable "delete hidden objects" or "ignore hidden objects" to avoid lost shading groups due to deeply nested instancing, make sure to manually delete unnecessary objects from your scene prior to submitting it. Otherwise you will end up with _thousands of layers and days of render time!_. **This warning does not apply to the arnold render options because it does not create render layers but uses a single cryptomatte AOV instead.**
 
